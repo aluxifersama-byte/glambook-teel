@@ -1,0 +1,17 @@
+# Local configuration and environment files
+.env
+*.local.php
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Uploaded files can be handled later when upload features exist
+uploads/
